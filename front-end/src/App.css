@@ -1,0 +1,95 @@
+/* 1. Global Container */
+.container {
+  display: flex; /* Fixed: Added flex so alignment works */
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px; /* Increased top/bottom breathing room */
+  font-family: system-ui, -apple-system, sans-serif; /* Modern, clean system font */
+}
+
+.app-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333333;
+}
+
+/* 2. The Weather Card */
+.card {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  min-width: 300px; /* Gives the card a consistent shape */
+  margin: 20px;
+  /* Softened the gradient to be less harsh on the eyes */
+  background: linear-gradient(to bottom right, #e0f7fa, #80deea);
+  /* Smoother, wider shadow for a modern "floating" look */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+  border-radius: 20px;
+  transition: transform 0.3s ease; /* Smooth hover effect */
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Makes the card "lift" slightly */
+}
+
+.card-body {
+  padding: 30px; /* Tripled the padding so text isn't crammed against the edges */
+  color: #1a1a1a;
+  /* Removed the global bold weight to establish visual hierarchy */
+}
+
+/* 3. The Input Form */
+.city-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px; /* Modern way to space out items in a flexbox */
+  margin-top: 20px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.city-input {
+  flex: 1; /* Makes the input stretch to fill available space */
+  padding: 12px 16px;
+  font-size: 16px;
+  /* Replaced the thick 3px black border with a subtle gray one */
+  border: 1px solid #cccccc; 
+  border-radius: 12px;
+  outline: none; /* Removes the default blue glow */
+  transition: border-color 0.3s;
+}
+
+.city-input:focus {
+  border-color: #007093; /* Highlights nicely when typing */
+}
+
+/* 4. The Submit Button */
+.button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #007816;
+  color: white; /* Changed from black to white for readability */
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+.button:hover {
+  background-color: #45a049;
+}
+
+.button:active {
+  transform: scale(0.95); /* Satisfying "click" press effect */
+}
+
+/* 5. The Weather Icon */
+.weather-icon {
+  width: 60px;  /* Adjust this number to make it bigger or smaller */
+  height: 60px; /* Keep this the same as the width so it stays a perfect square */
+  margin: 0 auto; /* This perfectly centers the image inside the card */
+  margin-top: 10px; /* Gives a little breathing room above the icon */
+}
